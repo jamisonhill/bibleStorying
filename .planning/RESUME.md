@@ -1,22 +1,20 @@
 # Resume — Bible Storying Kenya app
 
-**Paused:** 2026-11-05 · **Reason:** 1.0.1 submitted to both stores; waiting on review
-**Phase/Task:** Phase 11 — 1.0.1 release, waiting on Apple + Google approval
-**Tree:** clean · **Last commit:** 6d4f638 planning: 1.0.1 submitted to both stores
+**Paused:** 2026-12-07 · **Reason:** 1.0.1 live on both stores; no active task
+**Phase/Task:** Between phases. Phase 11 (1.0.1) is complete; only client-side items remain open
+**Tree:** clean · **Last commit:** f48b925 planning: Ben notified of 1.0.1
 
 ## State
-- 1.0.1 contents: pinned story image (Ben's request), story numbers on cards, mini-player hidden on its own story, Android lock-screen artwork, Send Feedback (More tab → feedback.obedworks.com → REPORTS.md).
-- iOS 1.0.1 (build 4): Waiting for Review (review submission 46f17101), release type After Approval, still unlisted. Existing users get it through normal App Store updates.
-- Android 1.0.1 (vc 4): production track, status completed with release notes, in Google review.
-- The 1.0.0 preview APK went to the user for device checks; results not reported yet.
+- iOS 1.0.1 READY_FOR_SALE (still unlisted); Android 1.0.1 (vc 4) live on production. Ben has been told.
+- APK device checks passed (lock-screen artwork, mini-player hide, pinned image, Send Feedback).
+- Nightly content run: pipeline now keeps `generatedAt` when the fingerprint is unchanged (fb29f6d), so no-op nights should no longer commit or redeploy Pages.
+- No open REPORTS.md items.
 
 ## Next action
-1. ~~Check review status~~ Done 2026-12-07: iOS 1.0.1 READY_FOR_SALE; Android 1.0.1 (vc 4) completed on production. Ben told.
-2. ~~APK device checks~~ Done 2026-12-07: all good.
+1. Check the Actions history (`gh run list --workflow content-update.yml`) for the first nights after 2026-12-07: unchanged nights should show `changed=false` with no "update bundle" commit.
+2. Otherwise wait on the client items in PROGRESS.md (360p film master, story 25 scripture ref, story 31 cloth art).
 
 ## Gotchas
-- iOS What's New also mentions the Android lock-screen artwork. Harmless; change it only if asked.
-- Play API: a track PUT may hold only one `completed` release, so send just the new release.
-- EAS submits need key paths added to app/eas.json temporarily, then `git checkout app/eas.json`. Android key: /Users/jamisonhill/.google-play/obed-works-play-publishing.json. iOS: ASC key MJ2A5MH3KV, issuer ff442907-b72c-4ffa-a2d6-e526a6569aa1.
-- Local iOS sim builds: `app/ios/` is generated; if the build breaks, run `npx expo prebuild -p ios --clean` and set `ios/.xcode.env.local` NODE_BINARY=/opt/homebrew/bin/node. The simulator runs headless (no Simulator.app), so taps aren't possible.
+- A Pages deploy that fails with "No artifacts named github-pages" is a GitHub timing glitch. Don't re-run the same run (the stale artifact makes it fail with "Multiple artifacts"); dispatch a fresh run with `gh workflow run content-update.yml`.
+- Store status: no helper script in the repo. ASC key MJ2A5MH3KV (issuer ff442907-b72c-4ffa-a2d6-e526a6569aa1), app 6816198255; Play key /Users/jamisonhill/.google-play/obed-works-play-publishing.json.
 - Nightly content commits land on main daily; `git pull --rebase` before pushing.

@@ -30,14 +30,8 @@
 ## Phase 9 — 1.0.0 store launch [COMPLETE — iOS unlisted + Android live; Ben has both links]
 - [ ] EU trader status (currently non-trader)
 
-## Phase 11 — 1.0.1 release [IN PROGRESS]
-- [x] Merged `post-review` (story numbers, mini-player hide, Android artwork, lint clean)
-- [x] Ben's request: story image pinned at top while scrolling
-- [x] Wire in-app feedback (More → Send Feedback → feedback.obedworks.com)
-- [x] Version 1.0.1; iOS build 4 + Android vc 4 built and submitted (2026-11-05)
-- [ ] Device check of preview APK: lock-screen artwork, mini-player hide, pinned image, feedback
-- [ ] Apple + Google approval ← PAUSED HERE
-- [ ] Confirm both stores show 1.0.1, tell Ben
+## Phase 11 — 1.0.1 release [COMPLETE — live on both stores 2026-12-07; Ben told]
 
 ## Optional polish (not blocking)
 - [ ] RUNBOOK §13 references a React.xcframework recovery that is not in the file
+- [ ] Confirm the nightly content run makes no commit when the site is unchanged (fix fb29f6d)
