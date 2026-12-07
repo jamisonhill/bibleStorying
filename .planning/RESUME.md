@@ -9,10 +9,9 @@
 - iOS 1.0.1 (build 4): Waiting for Review (review submission 46f17101), release type After Approval, still unlisted. Existing users get it through normal App Store updates.
 - Android 1.0.1 (vc 4): production track, status completed with release notes, in Google review.
 - The 1.0.0 preview APK went to the user for device checks; results not reported yet.
-- Feedback test report fb-af22b4db was sent; mark it Done in the Inbox if it's still open.
 
 ## Next action
-1. Check review status: ASC (`/v1/apps/6816198255/appStoreVersions`) and Play Console. Once both show 1.0.1, tell Ben.
+1. ~~Check review status~~ Done 2026-12-07: iOS 1.0.1 READY_FOR_SALE; Android 1.0.1 (vc 4) completed on production. Tell Ben.
 2. Ask the user how the APK device checks went (lock-screen artwork, mini-player hide, pinned image, Send Feedback).
 
 ## Gotchas
