@@ -309,9 +309,11 @@ async function main() {
   const fingerprintInput = JSON.stringify({ stories: manifestStories, pages: manifestPages, videos: manifestVideos, collections: [...collections.values()] });
   const fingerprint = sha256(fingerprintInput);
   let previousFingerprint = '';
+  let previousGeneratedAt = '';
   try {
     const prev = JSON.parse(await fs.readFile(path.join(CONTENT_DIR, 'manifest.json'), 'utf8'));
     previousFingerprint = prev.fingerprint ?? '';
+    previousGeneratedAt = prev.generatedAt ?? '';
   } catch { /* first build */ }
 
   const changed = fingerprint !== previousFingerprint;
@@ -321,7 +323,10 @@ async function main() {
   const manifest = ManifestSchema.parse({
     schemaVersion: 1,
     contentVersion,
-    generatedAt: new Date().toISOString(),
+    // Keep the old timestamp when nothing changed. A fresh one would make
+    // manifest.json differ on every run, so the nightly workflow would commit
+    // and redeploy Pages even though no content changed.
+    generatedAt: !changed && previousGeneratedAt ? previousGeneratedAt : new Date().toISOString(),
     collections: [...collections.values()],
     stories: manifestStories,
     pages: manifestPages,
