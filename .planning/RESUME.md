@@ -12,7 +12,7 @@
 
 ## Next action
 1. ~~Check review status~~ Done 2026-12-07: iOS 1.0.1 READY_FOR_SALE; Android 1.0.1 (vc 4) completed on production. Tell Ben.
-2. Ask the user how the APK device checks went (lock-screen artwork, mini-player hide, pinned image, Send Feedback).
+2. ~~APK device checks~~ Done 2026-12-07: all good.
 
 ## Gotchas
 - iOS What's New also mentions the Android lock-screen artwork. Harmless; change it only if asked.
