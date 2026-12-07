@@ -11,7 +11,7 @@
 - The 1.0.0 preview APK went to the user for device checks; results not reported yet.
 
 ## Next action
-1. ~~Check review status~~ Done 2026-12-07: iOS 1.0.1 READY_FOR_SALE; Android 1.0.1 (vc 4) completed on production. Tell Ben.
+1. ~~Check review status~~ Done 2026-12-07: iOS 1.0.1 READY_FOR_SALE; Android 1.0.1 (vc 4) completed on production. Ben told.
 2. ~~APK device checks~~ Done 2026-12-07: all good.
 
 ## Gotchas
