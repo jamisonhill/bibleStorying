@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "contentVersion": 6,
- "generatedAt": "2026-12-07T13:57:47.807Z",
+ "contentVersion": 7,
+ "generatedAt": "2026-12-28T11:28:23.161Z",
  "collections": [
   {
    "id": "cbs",
@@ -340,7 +340,18 @@
       "acts/en/stephen-preaching-to-the-jewish-council",
       "acts/en/the-stoning-of-stephen",
       "acts/en/the-church-under-persecution",
-      "acts/en/simon-the-sorcerer"
+      "acts/en/simon-the-sorcerer",
+      "acts/en/philip-and-the-ethiopian-eunuch",
+      "acts/en/the-conversion-of-saul",
+      "acts/en/peters-vision-of-clean-and-unclean-animals",
+      "acts/en/peter-and-cornelius-the-gentile-pentecost",
+      "acts/en/the-church-in-antioch-famine-in-land",
+      "acts/en/peters-miraculous-escape-from-jail",
+      "acts/en/paul-and-barnabas-first-missionary-journey",
+      "acts/en/jerusalem-council",
+      "acts/en/paul-and-silas-in-jail",
+      "acts/en/paul-and-silas-in-thessalonica-and-berea",
+      "acts/en/paul-and-the-unknown-god"
      ],
      "booklet": {
       "url": "https://www.biblestoryingkenya.com/assets/files/read/acts_en/ACTS%201-10%20ENG%20.pdf",
@@ -360,7 +371,18 @@
       "acts/sw/stefano-akihubiri-baraza-la-wayahudi",
       "acts/sw/kupigwa-kwa-mawe-kwa-stefano",
       "acts/sw/kanisa-chini-ya-mateso",
-      "acts/sw/simoni-mchawi"
+      "acts/sw/simoni-mchawi",
+      "acts/sw/filipo-na-towashi-wa-kushi-ethiopia",
+      "acts/sw/uongofu-wa-sauli",
+      "acts/sw/maono-ya-petro-kuhusu-wanyama-safi-na-wasio-safi",
+      "acts/sw/petro-na-kornelio-pentekoste-ya-mataifa",
+      "acts/sw/kanisa-huko-antiokia-njaa-nchini",
+      "acts/sw/kutoroka-kwa-petro-kutoka-gerezani-kwa-miujiza",
+      "acts/sw/paulo-na-barnaba-safari-ya-kwanza-ya-umishonari",
+      "acts/sw/ushauri-wa-yerusalemu",
+      "acts/sw/paulo-na-sila-gerezani",
+      "acts/sw/paulo-na-sila-huko-thesalonike-na-beroya",
+      "acts/sw/paulo-na-mungu-asiyejulikana"
      ],
      "booklet": {
       "url": "https://www.biblestoryingkenya.com/assets/files/read/acts_sw/ACTS%201-10%20SWA%20.pdf",
@@ -5763,18 +5785,21 @@
    "order": 0,
    "crossKey": "pos_0",
    "title": "Wana Wawili Wapotevu, Sehemu ya Kwanza",
-   "scriptureRef": "Luka 15:1-2,11-2",
+   "scriptureRef": "Luka 15:1-2,11-24",
    "text": {
     "path": "stories/sonship__sw__wana-wawili-wapotevu-sehemu-ya-kwanza.json",
-    "sha256": "b2ffe75ea4230934042a42efb9a3819e16fa61a8bc9a8a5618e88f8d9aa0643c",
-    "bytes": 2995
+    "sha256": "5036200b5ba2bb1a2435f9c55c29d44c86f644870fd0dfb110d4b31cd8ae1745",
+    "bytes": 3123
    },
    "image": {
     "path": "images/cbf8f9b1e9da91f2.webp",
     "sha256": "cbf8f9b1e9da91f29a20ae3042e55ee256be75e0353c60a50b973fef2e9b4aa5",
     "bytes": 21264
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-1-wana-wawili-wapotevu-sehemu-ya-kwanza.mp3",
+    "bytes": 4406126
+   },
    "doc": {
     "url": "https://www.biblestoryingkenya.com/assets/files/read/sonship_sw/Wana%20Wawili%20Wapotevu.pdf",
     "bytes": 255863,
@@ -5791,15 +5816,18 @@
    "scriptureRef": "Luka 15",
    "text": {
     "path": "stories/sonship__sw__wana-wawili-wapotevu-sehemu-ya-pili.json",
-    "sha256": "7cbff56ecd18201e66ab9d8dde8c7dd8d46bcf7a8f42e46a80572fd1482a38c6",
-    "bytes": 4075
+    "sha256": "708af374f1bef540d423185b6bdc555a248a94a8e93c2d74ab3bdcfe338152ea",
+    "bytes": 4200
    },
    "image": {
     "path": "images/ae3043e3abecb1ec.webp",
     "sha256": "ae3043e3abecb1ec11e9ef9c90b9de31cdd717de55feaa71b67ed4cc6f7df58f",
     "bytes": 19800
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-2-wana-wawili-wapotevu-sehemu-ya-pili.MP3",
+    "bytes": 2505874
+   },
    "doc": {
     "url": "https://www.biblestoryingkenya.com/assets/files/read/sonship_sw/Wana%20Wawili%20Wapotevu%20-%20Sehemu%20ya%20pili.pdf",
     "bytes": 232855,
@@ -5816,15 +5844,18 @@
    "scriptureRef": "2 Samweli 4:4; 9:1-13 (Usuli: 1 Samweli 20:12-17)",
    "text": {
     "path": "stories/sonship__sw__daudi-na-mefiboshethi.json",
-    "sha256": "049d8b020b384b1a365a1dd2d978dbfb1267998f9b73c37e9c37857fd7ba1a24",
-    "bytes": 3098
+    "sha256": "3a20376782b6e8b9342a8b9c993aa3f8b4a7bf5c52d34892de83c93211b0a50e",
+    "bytes": 3209
    },
    "image": {
     "path": "images/824a90841da1d74d.webp",
     "sha256": "824a90841da1d74d1c95e216501ae8ea20b49513cd96efdc5634b82f7b8ae272",
     "bytes": 15676
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-3-daudi-na-mefiboshethi.MP3",
+    "bytes": 5187918
+   },
    "doc": {
     "url": "https://www.biblestoryingkenya.com/assets/files/read/sonship_sw/Daudi%20na%20Mefiboshethi.pdf",
     "bytes": 219451,
@@ -5841,15 +5872,18 @@
    "scriptureRef": "Luka 10:38-42, Mwanzo 3",
    "text": {
     "path": "stories/sonship__sw__maria-na-martha.json",
-    "sha256": "cca7f658371711d52d26eda1de7435f1f108d6842124eb34425b82d96224f68a",
-    "bytes": 1508
+    "sha256": "b586c7133c548d53006193ba47bbde1deea1d1d33208a67cf2742071019efb2c",
+    "bytes": 1615
    },
    "image": {
     "path": "images/df46d2ed505ae461.webp",
     "sha256": "df46d2ed505ae4616544c2a538b5516571302f530d6d6bbdbe57cf8f896f56dd",
     "bytes": 21566
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-4-mariamu-na-martha.MP3",
+    "bytes": 1779879
+   },
    "doc": {
     "url": "https://www.biblestoryingkenya.com/assets/files/read/sonship_sw/Maria%20na%20Martha.pdf",
     "bytes": 188636,
@@ -5866,15 +5900,18 @@
    "scriptureRef": "Mwanzo 3",
    "text": {
     "path": "stories/sonship__sw__mwanamke-na-nyoka1.json",
-    "sha256": "62d2c399b861b2bb4d011d40bab36dca6de3748e0a2f7c10ce379c8d63b7d152",
-    "bytes": 3495
+    "sha256": "973189943be2f9ff8c06a19b74434fb98ed21c3a1b3038579d76c22adee4ba64",
+    "bytes": 3602
    },
    "image": {
     "path": "images/66d1f045dcb1738e.webp",
     "sha256": "66d1f045dcb1738eea524194aea1109b11bb1b6349d931aa31cf0c6468826915",
     "bytes": 27412
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-5-mwanamke-na-nyoka.mp3",
+    "bytes": 5750909
+   },
    "doc": {
     "url": "https://www.biblestoryingkenya.com/assets/files/read/sonship_sw/wanamke%20na%20Nyoka.pdf",
     "bytes": 234218,
@@ -5891,15 +5928,18 @@
    "scriptureRef": "Luka 12:15-21,31,34 / Ufunuo 3:15-20",
    "text": {
     "path": "stories/sonship__sw__tajiri-mpumbavu-na-kanisa-la-tajiri-mpumbavu.json",
-    "sha256": "7ae22cdd1732c3b782ef68d1084153b9517540962a2025b0303018390b8e7102",
-    "bytes": 2190
+    "sha256": "e536f58a2d934850fa52a4f1ba5864deadede267e0870a8de36ba36eb71445a7",
+    "bytes": 2320
    },
    "image": {
     "path": "images/3135936443f77830.webp",
     "sha256": "3135936443f77830b469c28ed3f572af0026a0a19735166153add76222ef2ecb",
     "bytes": 17328
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-6-tajiri-mpumbavu-na-kanisa-tajiri-pumbavu.mp3",
+    "bytes": 8054282
+   },
    "doc": {
     "url": "https://www.biblestoryingkenya.com/assets/files/read/sonship_sw/Tajiri%20Mpumbavu%20na%20Kanisa%20la%20Tajiri%20Mpumbavu.pdf",
     "bytes": 240986,
@@ -5916,15 +5956,18 @@
    "scriptureRef": "Mwanzo 12:1-8; Mwanzo 15",
    "text": {
     "path": "stories/sonship__sw__abramu-imani-kuhesabiwa-haki.json",
-    "sha256": "9c0220aaf2f57c3c60ce381d96e6dde78121e87a142499b9d8d2ed6f52d1a18d",
-    "bytes": 3422
+    "sha256": "2c95774f37d097d2455821ee73b721bb26b3175d924e8f04374340bd7f24b4e8",
+    "bytes": 3518
    },
    "image": {
     "path": "images/cbc98d22d126d3fe.webp",
     "sha256": "cbc98d22d126d3fe29a759d1a0fbb7e5b5ef319c99d1f639ee989ec3451381b5",
     "bytes": 16950
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-7-abramu.MP3",
+    "bytes": 5728967
+   },
    "doc": {
     "url": "https://www.biblestoryingkenya.com/assets/files/read/sonship_sw/Abramu-Imani%20Kuhesabiwa%20Haki.pdf",
     "bytes": 286677,
@@ -5941,15 +5984,18 @@
    "scriptureRef": "Yohana 3:1-21 (pia Hesabu 21:4-9)",
    "text": {
     "path": "stories/sonship__sw__nikodemo-na-nyoka-wa-shaba.json",
-    "sha256": "1e1af82fb5c18039fcf0d1595d0541c19c87191c7b4ba5409553b1391853fa4a",
-    "bytes": 2963
+    "sha256": "21f9185be62255eeff507635379b4717140f7b52c19882252bf4574131ff0dfa",
+    "bytes": 3079
    },
    "image": {
     "path": "images/718379eafebd97e4.webp",
     "sha256": "718379eafebd97e4609251e9868a25a75f1361099f922ada8032a3673fd7708a",
     "bytes": 24848
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-8-nikodemo-na-nyoka-wa-shaba.MP3",
+    "bytes": 4932754
+   },
    "doc": {
     "url": "https://www.biblestoryingkenya.com/assets/files/read/sonship_sw/Nikodemo%20na%20Nyoka%20wa%20Shaba.pdf",
     "bytes": 250759,
@@ -5966,15 +6012,18 @@
    "scriptureRef": "Luka 18:9-14",
    "text": {
     "path": "stories/sonship__sw__mfarisayo-na-mtoza-ushuru.json",
-    "sha256": "48b5c9f474a417d2716d5d6be059ae9eaaf9f31c62bf64c3c0ee02824a0766b7",
-    "bytes": 2063
+    "sha256": "bda200087d99ecb10295f04974f106f1700d282d53b1f9e39e2f83c01baec19a",
+    "bytes": 2178
    },
    "image": {
     "path": "images/f1905f9fc606dd21.webp",
     "sha256": "f1905f9fc606dd21b83b0274fc7bced111321a65e7f25fba71d6c64aa0cb84cc",
     "bytes": 12586
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-9-mfarisayo-na-mtoza-ushuru.MP3",
+    "bytes": 2159804
+   },
    "doc": {
     "url": "https://www.biblestoryingkenya.com/assets/files/read/sonship_sw/Mfarisayo%20na%20Mtoza%20Ushuru.pdf",
     "bytes": 213199,
@@ -5991,15 +6040,18 @@
    "scriptureRef": "Matayo 19:16-26 (& Luka 18:18-30, Marko 10:17-27)",
    "text": {
     "path": "stories/sonship__sw__yesu-na-kijana-tajiri.json",
-    "sha256": "e0fe4c231e7ccd3f8c7622f18ea0d508d3e758d77b9a185b36118d5f7bd5984f",
-    "bytes": 2165
+    "sha256": "48a1949e20145c1f8385a005184868ac3696db67caee76aef7409df955590f49",
+    "bytes": 2277
    },
    "image": {
     "path": "images/5b0d72ff33de975c.webp",
     "sha256": "5b0d72ff33de975c22f85355fad5db044fe96e2f127398122219608f507e70aa",
     "bytes": 16028
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-10-yesu-na-kijana-tajiri.MP3",
+    "bytes": 3703954
+   },
    "doc": {
     "url": "https://www.biblestoryingkenya.com/assets/files/read/sonship_sw/Yesu%20na%20Kijana%20Tajiri.pdf",
     "bytes": 220191,
@@ -6016,15 +6068,18 @@
    "scriptureRef": "Marko 2:28-3:6",
    "text": {
     "path": "stories/sonship__sw__yesu-na-mafarisayo-mabishano-ya-sabato.json",
-    "sha256": "5e3e986ab06934c75313c9ba449fe2bf603257272d324888ee23223f63185b54",
-    "bytes": 2602
+    "sha256": "56065a2a4c67ccf61d9e2ab957570adad29b24c39c8615dbd63d766a27d9f74a",
+    "bytes": 2710
    },
    "image": {
     "path": "images/de06f5db6fbf00ee.webp",
     "sha256": "de06f5db6fbf00ee5f824d73b03cef2e30ef667c790aafce488a9e5734b1b434",
     "bytes": 50196
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-11-yesu-na-mafarisay.mp3",
+    "bytes": 3981061
+   },
    "doc": {
     "url": "https://www.biblestoryingkenya.com/assets/files/read/sonship_sw/Yesu%20na%20Mafarisayo-Mabishano%20ya%20Sabato.pdf",
     "bytes": 287382,
@@ -6041,15 +6096,18 @@
    "scriptureRef": "Isaya 6:1-13; 2 Mambo ya Nyakati 26 (Usuli: 2 Mambo ya Nyakati 26:1-23)",
    "text": {
     "path": "stories/sonship__sw__mwito-wa-isaya.json",
-    "sha256": "b2a6b3157acff150ecbc3dfa3bdcca41cdaaeb6ebbfc79f8cb1ef1ba8dadca05",
-    "bytes": 3232
+    "sha256": "c8c9ddbe43e086f23434d734b107a902e186c4b8135bc53828a2c8e16e4acdd6",
+    "bytes": 3343
    },
    "image": {
     "path": "images/822e1fb1030c38bf.webp",
     "sha256": "822e1fb1030c38bf3ec2197547271077f6ac3e82705c99c31e1a2ee52e2fa29c",
     "bytes": 26902
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-12-mwito-wa-nabii-isaya.MP3",
+    "bytes": 3434998
+   },
    "doc": {
     "url": "https://www.biblestoryingkenya.com/assets/files/read/sonship_sw/Mwito%20wa%20Isaya.pdf",
     "bytes": 214078,
@@ -6066,15 +6124,18 @@
    "scriptureRef": "2 Samweli 11:1-12:25, Zaburi 51:1-19",
    "text": {
     "path": "stories/sonship__sw__daudi-na-bathsheba.json",
-    "sha256": "b341ec8a6a202c59c4f83246188209e8fb2b42e12ed22dfc9db62e8d04c2d811",
-    "bytes": 3593
+    "sha256": "4b3b9530fad5953cdfd6fd8a50aef9aad6a4c21c808d96275cbc2bea220f4986",
+    "bytes": 3702
    },
    "image": {
     "path": "images/a3d82d222cab6676.webp",
     "sha256": "a3d82d222cab6676793bfef719eae81938efe3b62efba79459218b68ecd044fd",
     "bytes": 15518
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-13-daudi-na-bathsheba.MP3",
+    "bytes": 6851187
+   },
    "doc": null
   },
   "sonship/sw/sauli-na-waamaleki": {
@@ -6087,15 +6148,18 @@
    "scriptureRef": "1 Samweli 15:1-35; (Usuli: 1 Samweli 8:1-22; 13:1-14)",
    "text": {
     "path": "stories/sonship__sw__sauli-na-waamaleki.json",
-    "sha256": "389e3c837f7b1ead43ec272a2c48212aa7a39a78bc1ed1dbe646760a8f09ef59",
-    "bytes": 2867
+    "sha256": "d81a98a93ac944b13dfc573a1756973985f68ad8b72560e9a18f73d33e5b796d",
+    "bytes": 2976
    },
    "image": {
     "path": "images/568ce208537df45a.webp",
     "sha256": "568ce208537df45ace34504a2c78e81f77cbed4d019ece1babf3c7f6788b2424",
     "bytes": 22496
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-14-sauli-na-waameleki.MP3",
+    "bytes": 5201084
+   },
    "doc": null
   },
   "sonship/sw/petro-amkana-yesu": {
@@ -6108,15 +6172,18 @@
    "scriptureRef": "Mathayo 26:31-55, 69-75, Luka 22:61",
    "text": {
     "path": "stories/sonship__sw__petro-amkana-yesu.json",
-    "sha256": "98e6f110cb684684597565afe6d82c475b92025cfb560a8c9ee177c479875904",
-    "bytes": 3293
+    "sha256": "e6ed8bbeca59a27189ec0dfd5faba8e6b05002974b1c38192f0eefc5be3f5c4d",
+    "bytes": 3401
    },
    "image": {
     "path": "images/bec0dbc0a3bf61c7.webp",
     "sha256": "bec0dbc0a3bf61c7a063b41e0504c203552266ec2b7e24e14b5c8ab4f30a52a8",
     "bytes": 17902
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-15-petro-amkana-yesu.MP3",
+    "bytes": 6306377
+   },
    "doc": null
   },
   "sonship/sw/shadraka-meshaki-na-abednego-na-tanuru-ya-moto": {
@@ -6129,15 +6196,18 @@
    "scriptureRef": "Danieli 3:1-30",
    "text": {
     "path": "stories/sonship__sw__shadraka-meshaki-na-abednego-na-tanuru-ya-moto.json",
-    "sha256": "2135e73759ee32ba46fb8337ccf10d7b71650bb68ea4a3a92d847a120de087fe",
-    "bytes": 4926
+    "sha256": "a5c4b7398b0bf7937d8ee36cc396dea3ef4a5228ac8d190ad2b47e78df04c26f",
+    "bytes": 5063
    },
    "image": {
     "path": "images/8f77867cac3930a1.webp",
     "sha256": "8f77867cac3930a15811d817e9475a330cb43087a9462cbeb6fd49fa513cb0ce",
     "bytes": 19290
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-16-shadraka-meshaki-na-abednego-na-tanuru-ya-moto.MP3",
+    "bytes": 9063027
+   },
    "doc": null
   },
   "sonship/sw/yakobo-labani-raheli-na-lea": {
@@ -6150,15 +6220,18 @@
    "scriptureRef": "Mwanzo 29:15-35",
    "text": {
     "path": "stories/sonship__sw__yakobo-labani-raheli-na-lea.json",
-    "sha256": "0c7505b0343a385c333d536b58a2b49fe331927b2a064042b34051fda15db2c5",
-    "bytes": 3741
+    "sha256": "bea4788fa6a77009206bd900cb2a7fa127fc219d165c50587c1214e7974ab568",
+    "bytes": 3859
    },
    "image": {
     "path": "images/c098160536593510.webp",
     "sha256": "c0981605365935105f2714a334fef7f4f789782f63f238859a7f1a0409612803",
     "bytes": 13040
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-17-yakobo-labani-raheli-na-lea.mp3",
+    "bytes": 6743353
+   },
    "doc": null
   },
   "sonship/sw/naamani-na-bartimayo": {
@@ -6171,15 +6244,18 @@
    "scriptureRef": "2 Wafalme 5:1-15; Marko 10:46-52 na Luka 18:35-43",
    "text": {
     "path": "stories/sonship__sw__naamani-na-bartimayo.json",
-    "sha256": "95a59bbdfafb8db39f5a577c3681c95c69f22bbc053ff509a294eb794ccf795f",
-    "bytes": 3583
+    "sha256": "fa0de78ae7ff98dbd99c88ea9284c7cb2f6f2bc58d813fb4954a22c1878ecbbc",
+    "bytes": 3694
    },
    "image": {
     "path": "images/ead43767b2a13fa5.webp",
     "sha256": "ead43767b2a13fa5bfef54cb26a2b38a239db558e5e174bfac9988f87ea42163",
     "bytes": 22348
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-18-naamani-na-bartimayo.MP3",
+    "bytes": 7535177
+   },
    "doc": null
   },
   "sonship/sw/paulo-anamkemea-petro": {
@@ -6192,15 +6268,18 @@
    "scriptureRef": "Wagalatia 2:11-15, 20, 21; (Pia tazama Matendo 10:1-11:18; 15:1,2,5,7-11; 1 Petro 1:13-2:10",
    "text": {
     "path": "stories/sonship__sw__paulo-anamkemea-petro.json",
-    "sha256": "e78aa46e9bb36bcfaca2c26e5b2bd0f86d0f4e9eaaa6cfe3f4ebde79ea2ed26d",
-    "bytes": 3876
+    "sha256": "7842b8b07ca53fb8fbb59d939af7606107d966e84bc8a149529102cd9874f4a3",
+    "bytes": 3986
    },
    "image": {
     "path": "images/f92c470a4e0c921c.webp",
     "sha256": "f92c470a4e0c921c24ed2fe9fd2e06fb79a40e20fda4f30f5e88d51959255276",
     "bytes": 22064
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-19-paulo-amkemea-petro.MP3",
+    "bytes": 4895765
+   },
    "doc": null
   },
   "sonship/sw/mfano-wa-mtumishi-asiyesamehe": {
@@ -6213,15 +6292,18 @@
    "scriptureRef": "Mathayo 18:21-35",
    "text": {
     "path": "stories/sonship__sw__mfano-wa-mtumishi-asiyesamehe.json",
-    "sha256": "97f420db3cbfe6a57437609ade83ae21fb76d8b8bba745b7ac811d059afb7c02",
-    "bytes": 2325
+    "sha256": "5f7ebef7d917ee682d59e231edaa0ac95453fb64e6a53fa0cc800331b41782cc",
+    "bytes": 2445
    },
    "image": {
     "path": "images/f84d8831bf84b4f1.webp",
     "sha256": "f84d8831bf84b4f104b6511841028389fbadf6cebed79d642d3e3f380d08541f",
     "bytes": 19982
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-20-mfano-wa-mtumishi-asiyesamehe.mp3",
+    "bytes": 3869466
+   },
    "doc": null
   },
   "sonship/sw/yusufu-anawasamehe-ndugu-zake": {
@@ -6234,15 +6316,18 @@
    "scriptureRef": "Mwanzo 37, 39-50",
    "text": {
     "path": "stories/sonship__sw__yusufu-anawasamehe-ndugu-zake.json",
-    "sha256": "6ebea1a720cb368185f80aa0c3bb9513b5a635dd3fb6db7ceb8b293dc762e0f3",
-    "bytes": 3788
+    "sha256": "fcf5bf91ea76d69759b7c8b511f7507faefc65b3ab13ef09e57471cffa06a38e",
+    "bytes": 3908
    },
    "image": {
     "path": "images/1b63bad3bb4066ba.webp",
     "sha256": "1b63bad3bb4066baea56d8905ab3be6fc8e1829f69216c86e8a66a9fb556ee2c",
     "bytes": 18734
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-21-yusufu-anawasamehe-ndugu-zake.MP3",
+    "bytes": 6740846
+   },
    "doc": null
   },
   "sonship/sw/hasira-ya-yona-na-huruma-ya-mungu-yesu-na-mwanamke-mwenye-dhambi": {
@@ -6255,15 +6340,18 @@
    "scriptureRef": "Yona 4:1-11 / Luka 7:36-50; (Usuli: Yona 1:1-3:10)",
    "text": {
     "path": "stories/sonship__sw__hasira-ya-yona-na-huruma-ya-mungu-yesu-na-mwanamke-mwenye-dhambi.json",
-    "sha256": "2701cd2c1abf4e68417d7a818f9bd79e2b0d643891b8d88bd56fd611e576e65f",
-    "bytes": 5348
+    "sha256": "b2af37f30e8ec06ef2294269b8d9efe63b691b120995580a2b401ceccce64d36",
+    "bytes": 5472
    },
    "image": {
     "path": "images/235044baef733e21.webp",
     "sha256": "235044baef733e21a482fc823aea80f4104e608bf99ddc4d79e269f8fdd1ef54",
     "bytes": 18008
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-22-hasira-ya-yona-na-huruma-ya-mungu.MP3",
+    "bytes": 8383425
+   },
    "doc": null
   },
   "sonship/sw/yesu-anawaosha-miguu-wanafunzi-wake": {
@@ -6276,15 +6364,18 @@
    "scriptureRef": "Luka 22:24-27; Yohana 13:1-9, 12-17",
    "text": {
     "path": "stories/sonship__sw__yesu-anawaosha-miguu-wanafunzi-wake.json",
-    "sha256": "56c9fe8040791e8836ae4178514d999f2709ec676f6762ecbe76572d36c237a2",
-    "bytes": 3054
+    "sha256": "e8e5fbe83a85d078fdbbdcefc8c56ab4a1f642f386cc70c3e4dc19956c018a80",
+    "bytes": 3180
    },
    "image": {
     "path": "images/f077c5a5acb79341.webp",
     "sha256": "f077c5a5acb79341700115942709da72302147a67b64f5ecea1482e50cbcc13b",
     "bytes": 23686
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-23-yesu-anawaosha-miguu-wanafunzi-wake.mp3",
+    "bytes": 5191053
+   },
    "doc": null
   },
   "sonship/sw/rehoboamu-na-ufalme-uliogawanyika": {
@@ -6297,15 +6388,18 @@
    "scriptureRef": "1 Wafalme 11:1-4, 9-13; 12:1-19; (kama vile 2 Mambo ya Nyakati 10:1-19)",
    "text": {
     "path": "stories/sonship__sw__rehoboamu-na-ufalme-uliogawanyika.json",
-    "sha256": "bbc6c49f8d81b431fe1218ce791527419dd6fe6a34e191cc6aba9df50ad0814c",
-    "bytes": 3092
+    "sha256": "6ac5570513c98374f737024fd36fa92d732b5946d72c32f2f32d7b9edab3805d",
+    "bytes": 3216
    },
    "image": {
     "path": "images/2b27a4561139d375.webp",
     "sha256": "2b27a4561139d375cce0511f90356df0e1186b4bd8122297ee208f3a87a0eea5",
     "bytes": 16466
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-24-rehoboamu-na-ufalme-uliogawanyika.mp3",
+    "bytes": 5565336
+   },
    "doc": null
   },
   "sonship/sw/paulo-filemoni-na-onesimo": {
@@ -6318,15 +6412,18 @@
    "scriptureRef": "",
    "text": {
     "path": "stories/sonship__sw__paulo-filemoni-na-onesimo.json",
-    "sha256": "dcab3d81e9ddf398b08dd027aefc3c388b2cf200ba6bc7fdc49bab5ed1438dfc",
-    "bytes": 3387
+    "sha256": "06cc7500604087d02c69543f44840f995e512dd5bb17ebb0647632cf100414b3",
+    "bytes": 3503
    },
    "image": {
     "path": "images/86b32ba87f2d5869.webp",
     "sha256": "86b32ba87f2d58698c13a83bb223f96446096cf845df865a4294512d15b561a4",
     "bytes": 9966
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-25-paulo-filemoni-na-onesimo.MP3",
+    "bytes": 3964761
+   },
    "doc": null
   },
   "sonship/sw/yesu-anawafundisha-wanafunzi-wake-kuomba-na-kuomba-roho-mtakatifu": {
@@ -6339,15 +6436,18 @@
    "scriptureRef": "Luka 11:1-13; (tazama Mathayo 6:5-15, 7:7-11)",
    "text": {
     "path": "stories/sonship__sw__yesu-anawafundisha-wanafunzi-wake-kuomba-na-kuomba-roho-mtakatifu.json",
-    "sha256": "792d061db448223003d96b3a5e22627fb7fa12a8143ba72fd902ef86e0995538",
-    "bytes": 2354
+    "sha256": "ce21c743421d909ccc5d6080d9a8e6927f4c750a868e3c2a368398108585d91d",
+    "bytes": 2478
    },
    "image": {
     "path": "images/ce2ccf2f9d6af022.webp",
     "sha256": "ce2ccf2f9d6af0220ea414b9c865727ccff37c3f49d9d610102adf534f758a36",
     "bytes": 36982
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-26-yesu-anawafundisha-wanafunzi-wake.MP3",
+    "bytes": 3566028
+   },
    "doc": null
   },
   "sonship/sw/ezekieli-na-bonde-la-mifupa-kavu": {
@@ -6360,15 +6460,18 @@
    "scriptureRef": "Ezekieli 37:1-14",
    "text": {
     "path": "stories/sonship__sw__ezekieli-na-bonde-la-mifupa-kavu.json",
-    "sha256": "1deb1ae72091b955af1b58401c5f652e1c4a8e122394c7dd8d5a315350b5d1fa",
-    "bytes": 4638
+    "sha256": "9fc52eaf7218c04d11c0680974125fc94a834a0a6f4f3ecaebcc38ceb1c93917",
+    "bytes": 4761
    },
    "image": {
     "path": "images/0504beba7518e4c0.webp",
     "sha256": "0504beba7518e4c0c15f7b433e0b0b138729bf1030df84669bd63b168a0d39b7",
     "bytes": 32362
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-27-ezekieli-na-bonde-la-mifupa-kavu.MP3",
+    "bytes": 6406687
+   },
    "doc": null
   },
   "sonship/sw/yesu-anasoma-isaya-katika-sinagogi": {
@@ -6381,15 +6484,18 @@
    "scriptureRef": "Luka 4:14-30(Pia Isaya 61:1,2a; 58:6)",
    "text": {
     "path": "stories/sonship__sw__yesu-anasoma-isaya-katika-sinagogi.json",
-    "sha256": "a182b461b1a26cae1abaffbe4c8f6785f5c0cd1b58baf6960a09a0ce949717fb",
-    "bytes": 2800
+    "sha256": "2293d4f362810b8a942e86a54a860301dc99e1604a48d4e6fc20da322da6cedd",
+    "bytes": 2925
    },
    "image": {
     "path": "images/686bf72c80663055.webp",
     "sha256": "686bf72c80663055578362d02b8eba95ba54d2a38f39a7a3891791d761cebd17",
     "bytes": 20578
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-28-yesu-anasoma-isaya-katika-sinagogi.MP3",
+    "bytes": 5165349
+   },
    "doc": null
   },
   "sonship/sw/mfano-wa-mina-kumi": {
@@ -6402,15 +6508,18 @@
    "scriptureRef": "Luka 19:11-27",
    "text": {
     "path": "stories/sonship__sw__mfano-wa-mina-kumi.json",
-    "sha256": "292022ec9e44cab6338235a8e72e49a7d4df4645195de3c55ac5fb403b4cf4a7",
-    "bytes": 3361
+    "sha256": "e05240028cf57e381e1c5866db8a41bc227acef59a3a5cae32a624c5d3f843fa",
+    "bytes": 3470
    },
    "image": {
     "path": "images/798b757136e8dbc3.webp",
     "sha256": "798b757136e8dbc3c590b39d2f14f589fab5158a557634931b37ffbd0f7134e6",
     "bytes": 13944
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-29-mfano-wa-mina-kumi.mp3",
+    "bytes": 4511451
+   },
    "doc": null
   },
   "sonship/sw/mfano-wa-mbegu-ya-haradali-na-chachu": {
@@ -6423,15 +6532,18 @@
    "scriptureRef": "Mathayo 13:31-33 (tazama Marko 4:30-33; Luka 13:19)",
    "text": {
     "path": "stories/sonship__sw__mfano-wa-mbegu-ya-haradali-na-chachu.json",
-    "sha256": "3222c3c2df8608a9e4c75b9baf0d7009f24bc3fbb6c19653fc5a895e8c26a4d6",
-    "bytes": 1395
+    "sha256": "85c9678ff553f17d506a7feba9992bbe895e7f34fda7bc77bfabb205c6760511",
+    "bytes": 1522
    },
    "image": {
     "path": "images/a6ecf3b5684d241e.webp",
     "sha256": "a6ecf3b5684d241eb0eb7f5811714573330d2a995f038d2182011ddcd69f12a4",
     "bytes": 9950
    },
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-30-mfano-wa-mbegu-ya-haradali-na-chachu.MP3",
+    "bytes": 1761071
+   },
    "doc": null
   },
   "sonship/sw/wafanyakazi-katika-shamba-la-mizabibu": {
@@ -6444,11 +6556,14 @@
    "scriptureRef": "Mathayo 20:1-16",
    "text": {
     "path": "stories/sonship__sw__wafanyakazi-katika-shamba-la-mizabibu.json",
-    "sha256": "f292a985fba74bb4e2cf64b65c2af563a13629b671162a724e296f108676eaa7",
-    "bytes": 3823
+    "sha256": "35d123847b4f562ea07fa227ac5ff4a20f7e8cbb12f1724fa0e6a86dd21a20d3",
+    "bytes": 3951
    },
    "image": null,
-   "audio": null,
+   "audio": {
+    "url": "https://www.biblestoryingkenya.com/assets/files/audio/hadithi-31-wafanyakazi-katika-shamba-la-mizabibu.MP3",
+    "bytes": 5017391
+   },
    "doc": null
   },
   "acts/en/the-ascension-of-jesus-christ": {
@@ -6726,6 +6841,237 @@
     "kind": "pdf"
    }
   },
+  "acts/en/philip-and-the-ethiopian-eunuch": {
+   "id": "acts/en/philip-and-the-ethiopian-eunuch",
+   "collection": "acts",
+   "lang": "en",
+   "order": 11,
+   "crossKey": "pos_11",
+   "title": "Philip and the Ethiopian Eunuch",
+   "scriptureRef": "Acts 8:26-39",
+   "text": {
+    "path": "stories/acts__en__philip-and-the-ethiopian-eunuch.json",
+    "sha256": "d60d85dcf158415eb84dffb960e61e685969eaebaa0fdc6f5bf46d6d5d99258d",
+    "bytes": 2331
+   },
+   "image": {
+    "path": "images/99d114c45450d1ba.webp",
+    "sha256": "99d114c45450d1baddb5bcede0c5a20e0406153c29856608811b8952fc7b565b",
+    "bytes": 74440
+   },
+   "audio": null,
+   "doc": null
+  },
+  "acts/en/the-conversion-of-saul": {
+   "id": "acts/en/the-conversion-of-saul",
+   "collection": "acts",
+   "lang": "en",
+   "order": 12,
+   "crossKey": "pos_12",
+   "title": "The Conversion of Saul",
+   "scriptureRef": "Acts 9:1-19",
+   "text": {
+    "path": "stories/acts__en__the-conversion-of-saul.json",
+    "sha256": "866883f31010a8c69503ebd4a4c90584d1f1898db999c6a2caf38538961c463e",
+    "bytes": 2751
+   },
+   "image": {
+    "path": "images/000f1445a704c70b.webp",
+    "sha256": "000f1445a704c70bfd15092f1676ad7804f4c9f3fd92108941eb4659bfe6a67e",
+    "bytes": 60502
+   },
+   "audio": null,
+   "doc": null
+  },
+  "acts/en/peters-vision-of-clean-and-unclean-animals": {
+   "id": "acts/en/peters-vision-of-clean-and-unclean-animals",
+   "collection": "acts",
+   "lang": "en",
+   "order": 13,
+   "crossKey": "pos_13",
+   "title": "Peter’s Vision of Clean and Unclean Animals",
+   "scriptureRef": "Acts 10:1-23",
+   "text": {
+    "path": "stories/acts__en__peters-vision-of-clean-and-unclean-animals.json",
+    "sha256": "1cd92a747f60f8e97f909013fb7ee83c5756e2c62727da12e54854e0ffc674b7",
+    "bytes": 2226
+   },
+   "image": {
+    "path": "images/7d5104baefd96c4c.webp",
+    "sha256": "7d5104baefd96c4c1bb97fb0d76ce0ae8c62f8006811a103efefa9437a6eb8dc",
+    "bytes": 75186
+   },
+   "audio": null,
+   "doc": null
+  },
+  "acts/en/peter-and-cornelius-the-gentile-pentecost": {
+   "id": "acts/en/peter-and-cornelius-the-gentile-pentecost",
+   "collection": "acts",
+   "lang": "en",
+   "order": 14,
+   "crossKey": "pos_14",
+   "title": "Peter and Cornelius/The Gentile Pentecost",
+   "scriptureRef": "Acts 10:23B-48",
+   "text": {
+    "path": "stories/acts__en__peter-and-cornelius-the-gentile-pentecost.json",
+    "sha256": "da80fcbc34b486bf9fb67ab1575d2461c377c71863197b2a53449e60d57bc628",
+    "bytes": 2536
+   },
+   "image": {
+    "path": "images/b143ec4a79334961.webp",
+    "sha256": "b143ec4a79334961d18a3c591b8264cc6c97fe0173ef971f9a4f6040af765182",
+    "bytes": 60038
+   },
+   "audio": null,
+   "doc": null
+  },
+  "acts/en/the-church-in-antioch-famine-in-land": {
+   "id": "acts/en/the-church-in-antioch-famine-in-land",
+   "collection": "acts",
+   "lang": "en",
+   "order": 15,
+   "crossKey": "pos_15",
+   "title": "The Church in Antioch / Famine in Land",
+   "scriptureRef": "Acts 11:1-30",
+   "text": {
+    "path": "stories/acts__en__the-church-in-antioch-famine-in-land.json",
+    "sha256": "a1487501548a0c9df2e4daeb8283909ad453963d7f957c0c42f444d172d0d6a6",
+    "bytes": 2386
+   },
+   "image": {
+    "path": "images/d1eb87be66584ab6.webp",
+    "sha256": "d1eb87be66584ab6713b931472534dfd28e36051d51d3e02424ec0bf5e0a4b46",
+    "bytes": 83358
+   },
+   "audio": null,
+   "doc": null
+  },
+  "acts/en/peters-miraculous-escape-from-jail": {
+   "id": "acts/en/peters-miraculous-escape-from-jail",
+   "collection": "acts",
+   "lang": "en",
+   "order": 16,
+   "crossKey": "pos_16",
+   "title": "Peter’s Miraculous Escape from Jail",
+   "scriptureRef": "Acts 12:1-17",
+   "text": {
+    "path": "stories/acts__en__peters-miraculous-escape-from-jail.json",
+    "sha256": "ba248eda786986f541128baf5c26d01659267470fa72561b4f72aeb108a9d99b",
+    "bytes": 2703
+   },
+   "image": {
+    "path": "images/4033737273baa419.webp",
+    "sha256": "4033737273baa4198d13b1474686e5751d6c7655c1faf4d2d8aaf079b2a8cd9a",
+    "bytes": 78376
+   },
+   "audio": null,
+   "doc": null
+  },
+  "acts/en/paul-and-barnabas-first-missionary-journey": {
+   "id": "acts/en/paul-and-barnabas-first-missionary-journey",
+   "collection": "acts",
+   "lang": "en",
+   "order": 17,
+   "crossKey": "pos_17",
+   "title": "A. Paul and Barnabas: First Missionary Journey",
+   "scriptureRef": "Acts 13-14",
+   "text": {
+    "path": "stories/acts__en__paul-and-barnabas-first-missionary-journey.json",
+    "sha256": "abbb5792be32c5862008a657f47419e177e65628d312c1e4a59cfe1eac674813",
+    "bytes": 2451
+   },
+   "image": {
+    "path": "images/350a686e9d8e62e9.webp",
+    "sha256": "350a686e9d8e62e97a58adfd8fb1e0c34b9ec56fdb1f1e5495a6579fb9bc1f07",
+    "bytes": 66772
+   },
+   "audio": null,
+   "doc": null
+  },
+  "acts/en/jerusalem-council": {
+   "id": "acts/en/jerusalem-council",
+   "collection": "acts",
+   "lang": "en",
+   "order": 18,
+   "crossKey": "pos_18",
+   "title": "B. Jerusalem Council",
+   "scriptureRef": "Acts 15:1-32",
+   "text": {
+    "path": "stories/acts__en__jerusalem-council.json",
+    "sha256": "c04cb509e26be26fe9b314c4a018d875ed2e8de43884e5f5353656b30e49aa3a",
+    "bytes": 2695
+   },
+   "image": {
+    "path": "images/350a686e9d8e62e9.webp",
+    "sha256": "350a686e9d8e62e97a58adfd8fb1e0c34b9ec56fdb1f1e5495a6579fb9bc1f07",
+    "bytes": 66772
+   },
+   "audio": null,
+   "doc": null
+  },
+  "acts/en/paul-and-silas-in-jail": {
+   "id": "acts/en/paul-and-silas-in-jail",
+   "collection": "acts",
+   "lang": "en",
+   "order": 19,
+   "crossKey": "pos_19",
+   "title": "Paul and Silas in Jail",
+   "scriptureRef": "Acts 16:11-40",
+   "text": {
+    "path": "stories/acts__en__paul-and-silas-in-jail.json",
+    "sha256": "a4a809bb574cf6ec5d1eef9837eaba368e3d14c6f40c72a558b13d6db03866bf",
+    "bytes": 2974
+   },
+   "image": {
+    "path": "images/7709f30456e8c949.webp",
+    "sha256": "7709f30456e8c949178be31f3b2847131267385d3bf207305764d7f92bd513d9",
+    "bytes": 69254
+   },
+   "audio": null,
+   "doc": null
+  },
+  "acts/en/paul-and-silas-in-thessalonica-and-berea": {
+   "id": "acts/en/paul-and-silas-in-thessalonica-and-berea",
+   "collection": "acts",
+   "lang": "en",
+   "order": 20,
+   "crossKey": "pos_20",
+   "title": "Paul and Silas in Thessalonica and Berea",
+   "scriptureRef": "Acts 17:1-15",
+   "text": {
+    "path": "stories/acts__en__paul-and-silas-in-thessalonica-and-berea.json",
+    "sha256": "ef510969c4088a8cd34e276e07b7d292990243b16b138e781f5a387a08c55eab",
+    "bytes": 2377
+   },
+   "image": {
+    "path": "images/3c0a05e0158ec7f4.webp",
+    "sha256": "3c0a05e0158ec7f4e756c29c2dce890bba75fa5db383fdeed9796f29452fab04",
+    "bytes": 66578
+   },
+   "audio": null,
+   "doc": null
+  },
+  "acts/en/paul-and-the-unknown-god": {
+   "id": "acts/en/paul-and-the-unknown-god",
+   "collection": "acts",
+   "lang": "en",
+   "order": 21,
+   "crossKey": "pos_21",
+   "title": "Paul and the Unknown God",
+   "scriptureRef": "Acts: 17:16-34",
+   "text": {
+    "path": "stories/acts__en__paul-and-the-unknown-god.json",
+    "sha256": "53e56e4165c0b2ed2038f804ddc6d6d2a6781fe2256aafd8a455e95f35892e39",
+    "bytes": 2607
+   },
+   "image": {
+    "path": "images/b5ecc9d15a60905e.webp",
+    "sha256": "b5ecc9d15a60905e10c41c6cf47505b09767d3abc3d8b3f346294ba82d814887",
+    "bytes": 46880
+   },
+   "audio": null,
+   "doc": null
+  },
   "acts/sw/kupaa-kwa-yesu-kristo": {
    "id": "acts/sw/kupaa-kwa-yesu-kristo",
    "collection": "acts",
@@ -7000,6 +7346,237 @@
     "bytes": 154589,
     "kind": "pdf"
    }
+  },
+  "acts/sw/filipo-na-towashi-wa-kushi-ethiopia": {
+   "id": "acts/sw/filipo-na-towashi-wa-kushi-ethiopia",
+   "collection": "acts",
+   "lang": "sw",
+   "order": 11,
+   "crossKey": "pos_11",
+   "title": "Filipo na Towashi wa Kushi (Ethiopia)",
+   "scriptureRef": "Matendo 8:26-39",
+   "text": {
+    "path": "stories/acts__sw__filipo-na-towashi-wa-kushi-ethiopia.json",
+    "sha256": "32bb4e2b735bb6edd90a9591f95a479ada1c57c040c4e7b0d8b3290ededd55a1",
+    "bytes": 2084
+   },
+   "image": {
+    "path": "images/99d114c45450d1ba.webp",
+    "sha256": "99d114c45450d1baddb5bcede0c5a20e0406153c29856608811b8952fc7b565b",
+    "bytes": 74440
+   },
+   "audio": null,
+   "doc": null
+  },
+  "acts/sw/uongofu-wa-sauli": {
+   "id": "acts/sw/uongofu-wa-sauli",
+   "collection": "acts",
+   "lang": "sw",
+   "order": 12,
+   "crossKey": "pos_12",
+   "title": "Uongofu wa Sauli",
+   "scriptureRef": "Matendo 9:1-19",
+   "text": {
+    "path": "stories/acts__sw__uongofu-wa-sauli.json",
+    "sha256": "d20c179fc95563c1eb164f78d7e0052d50657eb84137399be5aa8ec85d40db31",
+    "bytes": 2641
+   },
+   "image": {
+    "path": "images/000f1445a704c70b.webp",
+    "sha256": "000f1445a704c70bfd15092f1676ad7804f4c9f3fd92108941eb4659bfe6a67e",
+    "bytes": 60502
+   },
+   "audio": null,
+   "doc": null
+  },
+  "acts/sw/maono-ya-petro-kuhusu-wanyama-safi-na-wasio-safi": {
+   "id": "acts/sw/maono-ya-petro-kuhusu-wanyama-safi-na-wasio-safi",
+   "collection": "acts",
+   "lang": "sw",
+   "order": 13,
+   "crossKey": "pos_13",
+   "title": "Maono ya Petro Kuhusu Wanyama Safi na Wasio Safi",
+   "scriptureRef": "Matendo 10:1-23",
+   "text": {
+    "path": "stories/acts__sw__maono-ya-petro-kuhusu-wanyama-safi-na-wasio-safi.json",
+    "sha256": "4e728a24f6a2a42cba2eb8c13fc826760822f4ff819ad4aa8d39249f57b44d59",
+    "bytes": 2288
+   },
+   "image": {
+    "path": "images/7d5104baefd96c4c.webp",
+    "sha256": "7d5104baefd96c4c1bb97fb0d76ce0ae8c62f8006811a103efefa9437a6eb8dc",
+    "bytes": 75186
+   },
+   "audio": null,
+   "doc": null
+  },
+  "acts/sw/petro-na-kornelio-pentekoste-ya-mataifa": {
+   "id": "acts/sw/petro-na-kornelio-pentekoste-ya-mataifa",
+   "collection": "acts",
+   "lang": "sw",
+   "order": 14,
+   "crossKey": "pos_14",
+   "title": "Petro na Kornelio/Pentekoste ya Mataifa",
+   "scriptureRef": "Matendo 10:23b-48",
+   "text": {
+    "path": "stories/acts__sw__petro-na-kornelio-pentekoste-ya-mataifa.json",
+    "sha256": "78ce54d963a237c5a2c8c4e9df5d6163549a82a81931eeaf5f5736790ef7ed15",
+    "bytes": 2430
+   },
+   "image": {
+    "path": "images/b143ec4a79334961.webp",
+    "sha256": "b143ec4a79334961d18a3c591b8264cc6c97fe0173ef971f9a4f6040af765182",
+    "bytes": 60038
+   },
+   "audio": null,
+   "doc": null
+  },
+  "acts/sw/kanisa-huko-antiokia-njaa-nchini": {
+   "id": "acts/sw/kanisa-huko-antiokia-njaa-nchini",
+   "collection": "acts",
+   "lang": "sw",
+   "order": 15,
+   "crossKey": "pos_15",
+   "title": "Kanisa Huko Antiokia / Njaa Nchini",
+   "scriptureRef": "Matendo 11:1-30",
+   "text": {
+    "path": "stories/acts__sw__kanisa-huko-antiokia-njaa-nchini.json",
+    "sha256": "81219c226a5e4fd0e1c8413bfd972d7f2cda422cc73ab65e62a470568a0573fb",
+    "bytes": 2352
+   },
+   "image": {
+    "path": "images/d1eb87be66584ab6.webp",
+    "sha256": "d1eb87be66584ab6713b931472534dfd28e36051d51d3e02424ec0bf5e0a4b46",
+    "bytes": 83358
+   },
+   "audio": null,
+   "doc": null
+  },
+  "acts/sw/kutoroka-kwa-petro-kutoka-gerezani-kwa-miujiza": {
+   "id": "acts/sw/kutoroka-kwa-petro-kutoka-gerezani-kwa-miujiza",
+   "collection": "acts",
+   "lang": "sw",
+   "order": 16,
+   "crossKey": "pos_16",
+   "title": "Kutoroka kwa Petro kutoka Gerezani kwa Miujiza",
+   "scriptureRef": "Matendo 12:1-17",
+   "text": {
+    "path": "stories/acts__sw__kutoroka-kwa-petro-kutoka-gerezani-kwa-miujiza.json",
+    "sha256": "754374d3566d69af4ffdf81dae89e122f4bf340414af3c6cb5dc982274ef8a40",
+    "bytes": 2716
+   },
+   "image": {
+    "path": "images/4033737273baa419.webp",
+    "sha256": "4033737273baa4198d13b1474686e5751d6c7655c1faf4d2d8aaf079b2a8cd9a",
+    "bytes": 78376
+   },
+   "audio": null,
+   "doc": null
+  },
+  "acts/sw/paulo-na-barnaba-safari-ya-kwanza-ya-umishonari": {
+   "id": "acts/sw/paulo-na-barnaba-safari-ya-kwanza-ya-umishonari",
+   "collection": "acts",
+   "lang": "sw",
+   "order": 17,
+   "crossKey": "pos_17",
+   "title": "A. Paulo na Barnaba: Safari ya Kwanza ya Umishonari",
+   "scriptureRef": "Matendo 13-14",
+   "text": {
+    "path": "stories/acts__sw__paulo-na-barnaba-safari-ya-kwanza-ya-umishonari.json",
+    "sha256": "5b4d631781351d9e3e6329ce35ecb69cd86c3d2dcaa123d27fd5dcba65d4ae35",
+    "bytes": 2508
+   },
+   "image": {
+    "path": "images/350a686e9d8e62e9.webp",
+    "sha256": "350a686e9d8e62e97a58adfd8fb1e0c34b9ec56fdb1f1e5495a6579fb9bc1f07",
+    "bytes": 66772
+   },
+   "audio": null,
+   "doc": null
+  },
+  "acts/sw/ushauri-wa-yerusalemu": {
+   "id": "acts/sw/ushauri-wa-yerusalemu",
+   "collection": "acts",
+   "lang": "sw",
+   "order": 18,
+   "crossKey": "pos_18",
+   "title": "B. Ushauri wa Yerusalemu",
+   "scriptureRef": "Matendo 15:1-32",
+   "text": {
+    "path": "stories/acts__sw__ushauri-wa-yerusalemu.json",
+    "sha256": "4275b9df0971ae043e50b89038e23b6459d6c58c0ea67a253752bbbaf307b5ab",
+    "bytes": 2722
+   },
+   "image": {
+    "path": "images/350a686e9d8e62e9.webp",
+    "sha256": "350a686e9d8e62e97a58adfd8fb1e0c34b9ec56fdb1f1e5495a6579fb9bc1f07",
+    "bytes": 66772
+   },
+   "audio": null,
+   "doc": null
+  },
+  "acts/sw/paulo-na-sila-gerezani": {
+   "id": "acts/sw/paulo-na-sila-gerezani",
+   "collection": "acts",
+   "lang": "sw",
+   "order": 19,
+   "crossKey": "pos_19",
+   "title": "Paulo na Sila Gerezani",
+   "scriptureRef": "Matendo 16:1-40",
+   "text": {
+    "path": "stories/acts__sw__paulo-na-sila-gerezani.json",
+    "sha256": "eb3d0a58c98d19ba4a60d0d3f08aa7f486ec8995f1479dbf39daa195b7dfe4e9",
+    "bytes": 3022
+   },
+   "image": {
+    "path": "images/7709f30456e8c949.webp",
+    "sha256": "7709f30456e8c949178be31f3b2847131267385d3bf207305764d7f92bd513d9",
+    "bytes": 69254
+   },
+   "audio": null,
+   "doc": null
+  },
+  "acts/sw/paulo-na-sila-huko-thesalonike-na-beroya": {
+   "id": "acts/sw/paulo-na-sila-huko-thesalonike-na-beroya",
+   "collection": "acts",
+   "lang": "sw",
+   "order": 20,
+   "crossKey": "pos_20",
+   "title": "Paulo na Sila huko Thesalonike na Beroya",
+   "scriptureRef": "Matendo 17:1-15",
+   "text": {
+    "path": "stories/acts__sw__paulo-na-sila-huko-thesalonike-na-beroya.json",
+    "sha256": "ebcf48666750b9c5a529a04db562f3253aa31a3d007049a12adc7e2f6bbcae11",
+    "bytes": 2412
+   },
+   "image": {
+    "path": "images/3c0a05e0158ec7f4.webp",
+    "sha256": "3c0a05e0158ec7f4e756c29c2dce890bba75fa5db383fdeed9796f29452fab04",
+    "bytes": 66578
+   },
+   "audio": null,
+   "doc": null
+  },
+  "acts/sw/paulo-na-mungu-asiyejulikana": {
+   "id": "acts/sw/paulo-na-mungu-asiyejulikana",
+   "collection": "acts",
+   "lang": "sw",
+   "order": 21,
+   "crossKey": "pos_21",
+   "title": "Paulo na Mungu Asiyejulikana",
+   "scriptureRef": "Matendo: 17:16-34",
+   "text": {
+    "path": "stories/acts__sw__paulo-na-mungu-asiyejulikana.json",
+    "sha256": "8c09398dd70baa5945e13fff371263c1c56904a18dbef3b6f0f651c18a32127c",
+    "bytes": 2588
+   },
+   "image": {
+    "path": "images/b5ecc9d15a60905e.webp",
+    "sha256": "b5ecc9d15a60905e10c41c6cf47505b09767d3abc3d8b3f346294ba82d814887",
+    "bytes": 46880
+   },
+   "audio": null,
+   "doc": null
   }
  },
  "pages": {
@@ -7075,5 +7652,5 @@
    }
   }
  },
- "fingerprint": "efc93ecaa41dae304f92066200679f134fb64c7d2ddd64ea319863958385bfcc"
+ "fingerprint": "7e675be9b698983e545d411062d2bcf5a2af1342b007b9f5e6e5800f14d0745e"
 }
